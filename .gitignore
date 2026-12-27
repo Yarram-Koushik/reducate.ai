@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+index/
+logs/
+data/uploads/
+.venv/
+venv/
+.DS_Store
+Instructions.md
+Reducate.ai Assignment Book.pdf
+*.mp4
+deliverables/Pitch_Script_3min.md
+deliverables/Video_Interview_Guide_2min.md
+deliverables/Submission_Checklist.md
+deliverables/GitHub_Repo_Link.txt
+deliverables/figures/stitch_ui_design.png

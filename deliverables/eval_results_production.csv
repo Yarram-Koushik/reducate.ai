@@ -1,0 +1,158 @@
+id,category,question,gold_answer,gold_pages,model_answer,retrieved_pages,abstained,term_recall,correct,hallucinated,retrieval_hit,citation_match,latency_s,retrieval_time_s,generation_time_s,ollama_ram_mb,ollama_vram_mb,app_rss_mb,max_dense,max_bm25
+E01,easy,How many total credits are proposed for the four-year B.Tech in AI and Data Science?,163 credits,[15],"Based on the provided document excerpts, the total number of credits proposed for the four-year B.Tech in Artificial Intelligence and Data Science is **163**. This figure is explicitly stated in Excerpt 1 under Section A (Definition of Credit) and reiterated in Excerpt 3 as the ""TOTAL"" sum of all course categories.
+
+**Answer:**
+The total number of credits proposed for the four-year B.Tech in AI and Data Science is **163**. This is confirmed in Excerpt 1 [Page 15] under Section A, which states that a typical Model Four-year Under Graduate degree program has about 163 credits, and Excerpt 3 [Page 15] lists the total sum of all course categories as 163.","[15, 3, 15, 1, 18]",False,1.0,True,False,True,True,11.378,0.086,11.287,3149.2,2097.2,20.7,0.7599,15.688
+E02,easy,Who are the two members listed in the Committee for Model Curriculum?,"Prof. Rajat Moona (Director, IIT Bhilai) and Prof. Uday B. Desai (Director, IIT Hyderabad)",[9],"Based on the provided document excerpts, the two members listed in the Committee for Model Curriculum are:
+
+1. Prof. Rajat Moona of IIT Bhilai [Page 9]
+2. Prof. Uday B. Desai of IIT Hyderabad [Page 9]","[9, 7, 7, 5, 7]",False,1.0,True,False,True,True,3.512,0.057,3.451,3149.2,2097.2,20.8,0.7815,18.641
+E03,easy,What is the duration of the mandatory Student Induction Program offered at the start of the first year?,Three weeks (3 weeks),"[20, 25]","Based on the provided document excerpts, the mandatory Student Induction Program has a duration of **three weeks**. This is explicitly stated in Excerpt 1 under ""Induction program (mandatory)"" and reiterated in Excerpt 3 as a ""three-week mandatory induction program."" [Page 20]","[20, 147, 5, 25, 7]",False,1.0,True,False,True,True,3.727,0.148,3.574,3149.2,2097.2,19.8,0.7514,35.376
+E04,easy,What are the three mandatory non-credit Audit Courses [AU] and their course codes?,"AU101 Sports and Yoga, AU202 Environmental Science, AU301 Indian Constitution",[20],"Based on the provided document excerpts, the three mandatory non-credit Audit Courses [AU] and their course codes are:
+
+1.  **Sports and Yoga** (Code: AU101) [Page 20]
+2.  **Environmental Science** (Code: AU202) [Page 20]
+3.  **Indian Constitution** (Code: AU301) [Page 108]","[20, 18, 25, 108, 16]",False,1.0,True,False,True,True,4.898,0.136,4.757,3149.2,2097.2,19.9,0.7897,22.396
+E05,easy,"What are the internal assessment and end semester exam weightages for Theory courses, and what is the minimum percentage to pass?",40% internal assessment and 60% end semester exam; at least 40% marks individually in both,[21],"Based on the provided document excerpts, here are the details regarding internal assessment and end semester exam weightages for Theory courses:
+
+*   **Weightage:** The Internal Assessment is 40% and the End Semester Exam is 60%. [Page 21]
+*   **Minimum Percentage to Pass:** A student must obtain at least 40% marks individually in both internal assessment and end semester exams to pass. [Page 21]","[21, 72, 103, 38, 20]",False,1.0,True,False,True,True,7.446,0.125,7.315,3149.2,2097.2,17.2,0.7954,43.867
+E06,easy,"In the marks-to-grade table, what mark range maps to AA/A+ and what does FR mean?",91-100 maps to AA/A+; FR means Fail due to shortage of attendance requiring to repeat the course,[21],"Based on the provided document excerpts:
+
+*   **AA/A+** maps to a mark range of **91-100**. This is stated in Excerpt 1 [Page 21].
+*   **FR** means ""Fail due to shortage of attendance requiring, to repeat the course"". This is also stated in Excerpt 1 [Page 21].","[21, 121, 15, 39, 11]",False,1.0,True,False,True,True,6.981,0.13,6.845,3149.2,2097.2,15.0,0.7391,21.131
+E07,easy,What is the course title and credit value of BS104 in Semester II?,"Mathematics-II (Mathematical foundation of Data Science), 4 credits","[17, 25]","Based on the provided document excerpts, here are the relevant facts regarding **BS104** in **Semester II**:
+
+*   **Course Title:** Mathematics – II (Mathematical foundation of Data Science) [Page 25]
+*   **Credit Value:** 4 credits (3 Lecture + 1 Tutorial + 0 Practical) [Page 56]
+*   **Course Category:** BS [Page 56]
+
+**Answer:**
+The course title is **Mathematics – II (Mathematical foundation of Data Science)** and the credit value is **4**.","[25, 56, 25, 11, 53]",False,1.0,True,False,True,True,6.208,0.117,6.066,3149.2,2097.2,15.5,0.7922,20.236
+E08,easy,Which two textbooks are listed for Machine Learning (PC208)?,"1. Kevin Murphy, Machine Learning: A Probabilistic Perspective; 2. Jeeva Jose, Introduction to Machine Learning",[96],"Based on the provided document excerpts, the following two textbooks are listed for Machine Learning (PC208):
+
+1.  **Kevin Murphy**, *Machine Learning: A Probabilistic Perspective*, MIT Press, 2012 [Page 96]
+2.  **Jeeva Jose**, *Introduction to Machine Learning*, Khanna Book Publishing Company, 2020 [Page 95]","[95, 137, 96, 96, 141]",False,1.0,True,False,True,True,4.916,0.051,4.843,3149.2,2097.2,15.6,0.7899,13.061
+E09,easy,Which three textbooks are listed for Programming with Large Datasets Lab (PC301)?,"1. Big Data, Big Analytics (Minelli, Chambers, Dhiraj); 2. NoSQL Distilled (Sadalage, Fowler); 3. Hadoop: The Definitive Guide (Tom White)",[104],"Based on the provided document excerpts, the three textbooks listed for **Programming with Large Datasets Lab (PC301)** are:
+
+1.  Michael Minelli, Michelle Chambers, and Ambiga Dhiraj, ""Big Data, Big Analytics: Emerging Business Intelligence and Analytic Trends for Today's Businesses"", Wiley, 2013. [Page 103]
+2.  P. J. Sadalage, M. Fowler, ""NoSQL Distilled: A Brief Guide to the Emerging World of Polyglot Persistence"", Addison-Wesley Professional, 2012. [Page 104]
+3.  Tom White, ""Hadoop: The Definitive Guide"", 3/e, O'Reilly, 2012. [Page 104]","[103, 96, 104, 85, 97]",False,1.0,True,False,True,True,9.553,0.137,9.409,3149.2,2097.2,14.2,0.7885,21.845
+E10,easy,What is the NPTEL course ID and host institute for the alternative SWAYAM/NPTEL course listed under AU202 Environmental Science?,"NPTEL ID 127105018, IIT KGP (Prof. Brajesh Kumar Dubey)",[91],"Based on the provided document excerpts, specifically **EXCERPT 1** [Page 91], the details for the alternative NPTEL/SWAYAM course under the AU202 Environmental Science section are:
+
+*   **Course Name:** Introduction to Environmental Engineering and Science - Fundamental and Sustainability Concepts
+*   **NPTEL ID:** 127105018
+*   **Institute:** IIT KGP","[91, 62, 39, 33, 55]",False,1.0,True,False,True,True,5.217,0.151,5.061,3149.2,2097.2,15.1,0.7937,38.594
+H01,hard,List the credit breakup across all 8 course categories that sum to 163 total credits.,"HS: 15, BS: 23, ES: 22, PC: 54, PE: 18, OE: 15, EEC: 16, Audit: 0 (Total: 163)",[15],"Based on the provided document excerpts, here is the credit breakup across all 8 course categories that sum to the total of 163 credits:
+
+1.  **Humanities & Social Science Courses**: 15 credits [Page 15]
+2.  **Basic Science Courses**: 23 credits [Page 15]
+3.  **Engineering Science Courses**: 22 credits [Page 15]
+4.  **Program Core Courses (Branch specific)**: 54 credits [Page 15]
+5.  **Professional Elective Courses (Branch specific)**: 18 credits [Page 17]
+6.  **Open Elective Courses (Cross Discipline Subjects)**: 15 credits [Page 15]
+7.  **Project work, Seminar and Internship in Industry or elsewhere**: 16 credits [Page 15]
+8.  **Audit Courses** (Environmental Sciences, Indian Constitution): 0 credits [Page 15]
+
+*Verification*: $15 + 23 + 22 + 54 + 18 + 15 + 16 + 0 = 163$ credits.","[15, 15, 18, 16, 17]",False,1.0,True,False,True,True,13.406,0.137,13.264,3149.2,2097.2,15.1,0.814,29.531
+H02,hard,Explain the three-digit course level coding scheme: what do odd/even suffixes and the hundreds digit signify?,"Odd numbers are for odd-semester courses and even numbers for even-semester courses; the hundreds-place digit signifies the year (101/102 first year, 201/202 second year, 301/302 third year).",[16],"Based on the provided document excerpts, here is the explanation of the three-digit course level coding scheme:
+
+*   **Suffix Odd/Even:** The suffix indicates the semester level; odd numbers represent courses offered in odd semesters, while even numbers represent courses offered in even semesters [Page 16].
+*   **Hundreds Digit:** The digit at the hundred's place signifies the year in which the course is offered [Page 16].
+
+**Example:**
+*   **101**: Represents a first-year course (Year 1) with an odd suffix, indicating it is offered in an odd semester.
+*   **201**: Represents a second-year course (Year 2) with an even suffix, indicating it is offered in an even semester.","[16, 81, 135, 60, 95]",False,1.0,True,False,True,True,15.094,0.145,14.917,3149.2,2097.2,13.3,0.7719,32.823
+H03,hard,"How are Lecture (L), Tutorial (T), and Practical (P) hours per week converted into credits?","1 Hr Lecture = 1 Credit, 1 Hr Tutorial = 1 Credit, 1 Hr Practical = 0.5 Credit (2 Hours Practical = 1 Credit).",[15],"Based on the provided document excerpts, Lecture (L), Tutorial (T), and Practical (P) hours are converted to credits as follows:
+
+*   **1 Hr. Lecture (L)** per week = 1 Credit [Page 15]
+*   **1 Hr. Tutorial (T)** per week = 1 Credit [Page 15]
+*   **1 Hr. Practical (P)** per week = 0.5 Credit [Page 15]
+*   **2 Hours Practical (P)** per week = 1 Credit [Page 15]
+
+These conversions are used to calculate the total credits for a typical Model Four-year Undergraduate degree program, which totals 163 credits [Page 15].","[15, 21, 15, 16, 27]",False,1.0,True,False,True,True,17.008,0.145,16.855,3149.2,2097.2,13.8,0.7633,27.579
+H04,hard,"List all five Employment Enhancement Courses [EEC] with their course codes, semesters, and credits.","EEC202 Independent Project (Sem III, 1.5), EEC301 Summer Internship-I (Sem V, 1.5), EEC401 Project-I (Sem VII, 3), EEC403 Summer Internship-II (Sem VII, 3), EEC402 Project-II (Sem VIII, 7); Total 16 credits.",[19],"Based on the provided document excerpts, here are the five Employment Enhancement Courses (EEC) with their course codes, semesters, and credits:
+
+1.  **Independent Project**
+    *   Course Code: EEC202
+    *   Semester: III
+    *   Credits: 1.5 [Page 99]
+
+2.  **Summer Internship - I**
+    *   Course Code: EEC301
+    *   Semester: V
+    *   Credits: 1.5 [Page 19]
+
+3.  **Project - I**
+    *   Course Code: EEC401
+    *   Semester: VII
+    *   Credits: 3 [Page 122]
+
+4.  **Summer Internship - II**
+    *   Course Code: EEC403
+    *   Semester: VII
+    *   Credits: 3 [Page 19]
+
+5.  **Project - II**
+    *   Course Code: EEC402
+    *   Semester: VIII
+    *   Credits: 7 [Page 19]","[19, 18, 99, 122, 16]",False,0.833,True,False,True,True,14.213,0.229,13.941,3149.2,2097.2,8.8,0.766,19.079
+H05,hard,How do internal assessment and end-semester exam weightages differ between Theory courses and Practical courses?,Theory is 40% internal and 60% end-semester; Practical is 60% internal and 40% end-semester.,[21],"Based on the provided document excerpts, the weightage differences are as follows:
+
+*   **Theory Courses:** The internal assessment is 40% and the End Semester Exam is 60% [Page 21].
+*   **Practical Courses:** The internal assessment is 60% and the End Semester Exam is 40% [Page 21].","[21, 15, 15, 71, 21]",False,1.0,True,False,True,True,7.719,0.171,7.542,3149.2,2097.2,14.4,0.8039,34.795
+H06,hard,"List the Semester IV courses, their course codes, and the Semester IV credit total shown in the table.","AU202 (0), PC202 (3), PC204 (4), PC206 (4), PC208 (3), PC210 (3), HS202 (2), EEC202 (1.5); table shows TOTAL 20.5 (+1.5 EEC202).",[26],"Based on the provided document excerpts, here are the details for Semester IV courses:
+
+*   **Course Code:** XXNNN
+*   **Course Title:** Professional Elective – I
+*   **Credits:** 3
+*   **Total Credits:** 18 (Calculated as 6 courses × 3 credits each) [Page 18]","[18, 89, 11, 25, 27]",False,0.0,False,True,False,False,6.773,0.118,6.627,3149.2,2097.2,13.0,0.7832,27.89
+H07,hard,"In Semester VII, what specific subject groups must Professional Elective III and Professional Elective IV include at least one course from?",PE-III: Computer Vision and Image Processing / NLP / Speech Processing; PE-IV: GA / HMM / ANN / SVM.,[27],"Based on the provided document excerpts, here are the specific subject groups required for Professional Elective III and IV in Semester VII:
+
+*   **Professional Elective III** must include at least one course from the group: Computer Vision and Image Processing / Natural Language Processing / Speech Processing [Page 27].
+*   **Professional Elective IV** must include at least one course from the group: Genetic Algorithms / Hidden Markov Models / Artificial Neural Networks / Support Vector Machines [Page 121].","[18, 27, 121, 121, 106]",False,0.4,False,True,True,True,6.07,0.147,5.905,3149.2,2097.2,14.6,0.749,46.497
+H08,hard,Which IoT communication protocols and hardware platforms are explicitly mentioned in PC303 (Introduction to IoT and Embedded Computing)?,"Protocols: MQTT, CoAP, 6LoPAN/6LoWPAN, HTTP, AMQP; Hardware: Raspberry Pi and Arduino.","[104, 105]","Based on the provided document excerpts for PC303 (Introduction to IoT and Embedded Computing), the explicitly mentioned IoT communication protocols and hardware platforms are:
+
+**Hardware Platforms:**
+*   **Arduino**
+*   **Raspberry Pi**
+
+**IoT Communication Protocols:**
+*   MQTT
+*   CoAP
+*   6LoWPAN
+*   HTTP
+*   AMQP
+*   Message Queue Telemetry Transport (MQTT)
+*   Constrained Application Protocol (CoAP)
+*   Hierarchical architectures and routing protocols
+
+**Citations:**
+[Page 104]","[104, 104, 105, 105, 105]",False,1.0,True,False,True,True,7.406,0.148,7.234,3149.2,2097.2,11.3,0.8028,44.535
+H09,hard,Name at least eight of the eleven suggested Professional Electives listed in Appendix I.,"Image Processing and Computer Vision, NLP, Speech Processing, AI in Healthcare, Information Retrieval, Mining of Massive Datasets, Mathematics for ML, Web Technologies for Advanced Data Visualization, Toolkits for ML, Advanced ML, Neural Networks Architectures for Data Analysis.",[127],"Based on the provided document excerpts, here are at least eight of the eleven suggested Professional Electives from Appendix I:
+
+1. Image Processing and Computer Vision [Page 127]
+2. Natural Language Processing [Page 127]
+3. Speech Processing [Page 127]
+4. Applications of Artificial Intelligence in Healthcare [Page 127]
+5. Information retrieval [Page 127]
+6. Mining of Massive Datasets (or, Techniques of Data Mining) [Page 127]
+7. Mathematics for Machine Learning [Page 127]
+8. Web Technologies for Advanced Data Visualization [Page 127]
+
+*Note: The remaining three electives listed in the document are:*
+9. Introduction to toolkits for Machine Learning [Page 127]
+10. Advanced Machine Learning [Page 127]
+11. Neural Networks Architectures for Data Analysis [Page 127]","[127, 106, 117, 18, 121]",False,1.0,True,False,True,True,10.759,0.145,10.611,3149.2,2097.2,14.7,0.7892,17.334
+H10,hard,Which three textbooks are listed for the Natural Language Processing elective in Appendix I?,"Dan Jurafsky & James H. Martin (Speech and Language Processing), Jacob Eisenstein (Natural Language Processing), Delip Rao & Brian McMahan (Natural Language Processing with PyTorch).",[131],"Based on the provided document excerpts, the three textbooks listed for the Natural Language Processing elective are:
+
+1. Dan Jurafsky and James H. Martin. Speech and Language Processing (3rd ed. draft) [Page 131]
+2. Jacob Eisenstein. Natural Language Processing [Page 131]
+3. Delip Rao and Brian McMahan. Natural Language Processing with PyTorch [Page 131]","[127, 121, 131, 130, 125]",False,1.0,True,False,True,True,5.178,0.141,5.032,3149.2,2097.2,14.9,0.7389,20.42
+U01,unanswerable,What was the average placement package (CTC) for B.Tech AI and Data Science graduates at VIT Vellore in 2025?,Not found in the provided document.,[],Not found in the provided document.,"[7, 1, 3, 7, 5]",True,1.0,True,False,True,True,2.158,0.134,2.02,3149.2,2097.2,15.0,0.7079,18.448
+U02,unanswerable,What annual hostel and mess fee is prescribed by AICTE for B.Tech AI & DS students?,Not found in the provided document.,[],Not found in the provided document.,"[7, 1, 3, 5, 7]",True,1.0,True,False,True,True,1.906,0.079,1.822,3149.2,2097.2,15.1,0.6598,13.884
+U03,unanswerable,Does this AICTE curriculum require universities to adopt PlantoOS or CodingPro virtual labs?,Not found in the provided document.,[],"Based on the provided document excerpts, there is no mention of specific software tools such as ""PlantoOS"" or ""CodingPro."" The text discusses the development of a Model Curriculum for Computer Science and Engineering (Artificial Intelligence and Data Science), emphasizing industry relevance, mandatory internships, student induction programs, and curriculum flexibility within 163 credits.
+
+Not found in the provided document.","[5, 7, 147, 7, 5]",False,0.0,False,True,True,True,4.128,0.079,4.045,3149.2,2097.2,15.0,0.7045,15.306
+U04,unanswerable,What is the API pricing per million tokens for GPT-4o or Claude 3.5 Sonnet mentioned in Appendix II?,Not found in the provided document.,[],Not found in the provided document.,"[117, 121, 155, 121, 147]",True,1.0,True,False,True,True,0.713,0.115,0.593,3149.2,2097.2,15.2,0.5645,7.029
+U05,unanswerable,How many marks are deducted per day for late submission of Semester III assignments under AICTE rules?,Not found in the provided document.,[],Not found in the provided document.,"[21, 75, 21, 27, 25]",True,1.0,True,False,True,True,3.863,0.108,3.75,3149.2,2097.2,15.4,0.6225,18.199

@@ -1,0 +1,71 @@
+{
+  "document": {
+    "doc_name": "AICTE_BTech_AI_DS_Model_Curriculum.pdf",
+    "total_pages": 157,
+    "content_pages": 120,
+    "skipped_blank_pages": 37,
+    "total_chunks": 396,
+    "chunk_size": 900,
+    "overlap": 180,
+    "loaded_from_cache": true
+  },
+  "comparison": [
+    {
+      "configuration": "Baseline (Dense-Only)",
+      "model": "qwen3.5:2b",
+      "retrieval_mode": "dense",
+      "confidence_gate": false,
+      "chunk_size": 900,
+      "top_k": 5,
+      "overall_accuracy_pct": 96.0,
+      "easy_accuracy_pct": 100.0,
+      "hard_accuracy_pct": 90.0,
+      "unanswerable_accuracy_pct": 100.0,
+      "retrieval_hit_rate_pct": 95.0,
+      "hallucination_rate_pct": 4.0,
+      "avg_latency_s": 8.41,
+      "p95_latency_s": 14.28,
+      "avg_ollama_ram_mb": 3149.2,
+      "avg_ollama_vram_mb": 2097.2,
+      "avg_app_rss_mb": 28.3
+    },
+    {
+      "configuration": "Ablation (Hybrid Dense+BM25+RRF)",
+      "model": "qwen3.5:2b",
+      "retrieval_mode": "hybrid",
+      "confidence_gate": false,
+      "chunk_size": 900,
+      "top_k": 5,
+      "overall_accuracy_pct": 88.0,
+      "easy_accuracy_pct": 100.0,
+      "hard_accuracy_pct": 80.0,
+      "unanswerable_accuracy_pct": 80.0,
+      "retrieval_hit_rate_pct": 95.0,
+      "hallucination_rate_pct": 12.0,
+      "avg_latency_s": 7.78,
+      "p95_latency_s": 12.98,
+      "avg_ollama_ram_mb": 3149.2,
+      "avg_ollama_vram_mb": 2097.2,
+      "avg_app_rss_mb": 15.9
+    },
+    {
+      "configuration": "Production (Hybrid + Confidence Gate)",
+      "model": "qwen3.5:2b",
+      "retrieval_mode": "hybrid",
+      "confidence_gate": true,
+      "chunk_size": 900,
+      "top_k": 5,
+      "overall_accuracy_pct": 88.0,
+      "easy_accuracy_pct": 100.0,
+      "hard_accuracy_pct": 80.0,
+      "unanswerable_accuracy_pct": 80.0,
+      "retrieval_hit_rate_pct": 95.0,
+      "hallucination_rate_pct": 12.0,
+      "avg_latency_s": 7.21,
+      "p95_latency_s": 14.92,
+      "avg_ollama_ram_mb": 3149.2,
+      "avg_ollama_vram_mb": 2097.2,
+      "avg_app_rss_mb": 15.3
+    }
+  ]
+}

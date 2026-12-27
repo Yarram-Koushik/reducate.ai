@@ -1,0 +1,202 @@
+[
+  {
+    "id": "E01",
+    "category": "easy",
+    "question": "How many total credits are proposed for the four-year B.Tech in AI and Data Science?",
+    "gold_answer": "163 credits",
+    "gold_pages": [15],
+    "required_terms": ["163"]
+  },
+  {
+    "id": "E02",
+    "category": "easy",
+    "question": "Who are the two members listed in the Committee for Model Curriculum?",
+    "gold_answer": "Prof. Rajat Moona (Director, IIT Bhilai) and Prof. Uday B. Desai (Director, IIT Hyderabad)",
+    "gold_pages": [9],
+    "required_terms": ["rajat moona", "uday", "desai"]
+  },
+  {
+    "id": "E03",
+    "category": "easy",
+    "question": "What is the duration of the mandatory Student Induction Program offered at the start of the first year?",
+    "gold_answer": "Three weeks (3 weeks)",
+    "gold_pages": [20, 25],
+    "required_terms": ["three", "week"]
+  },
+  {
+    "id": "E04",
+    "category": "easy",
+    "question": "What are the three mandatory non-credit Audit Courses [AU] and their course codes?",
+    "gold_answer": "AU101 Sports and Yoga, AU202 Environmental Science, AU301 Indian Constitution",
+    "gold_pages": [20],
+    "required_terms": ["au101", "au202", "au301", "sports", "environmental", "constitution"]
+  },
+  {
+    "id": "E05",
+    "category": "easy",
+    "question": "What are the internal assessment and end semester exam weightages for Theory courses, and what is the minimum percentage to pass?",
+    "gold_answer": "40% internal assessment and 60% end semester exam; at least 40% marks individually in both",
+    "gold_pages": [21],
+    "required_terms": ["40%", "60%"]
+  },
+  {
+    "id": "E06",
+    "category": "easy",
+    "question": "In the marks-to-grade table, what mark range maps to AA/A+ and what does FR mean?",
+    "gold_answer": "91-100 maps to AA/A+; FR means Fail due to shortage of attendance requiring to repeat the course",
+    "gold_pages": [21],
+    "required_terms": ["91", "100", "attendance"]
+  },
+  {
+    "id": "E07",
+    "category": "easy",
+    "question": "What is the course title and credit value of BS104 in Semester II?",
+    "gold_answer": "Mathematics-II (Mathematical foundation of Data Science), 4 credits",
+    "gold_pages": [17, 25],
+    "required_terms": ["mathematics", "data science", "4"]
+  },
+  {
+    "id": "E08",
+    "category": "easy",
+    "question": "Which two textbooks are listed for Machine Learning (PC208)?",
+    "gold_answer": "1. Kevin Murphy, Machine Learning: A Probabilistic Perspective; 2. Jeeva Jose, Introduction to Machine Learning",
+    "gold_pages": [96],
+    "required_terms": ["murphy", "jeeva jose"]
+  },
+  {
+    "id": "E09",
+    "category": "easy",
+    "question": "Which three textbooks are listed for Programming with Large Datasets Lab (PC301)?",
+    "gold_answer": "1. Big Data, Big Analytics (Minelli, Chambers, Dhiraj); 2. NoSQL Distilled (Sadalage, Fowler); 3. Hadoop: The Definitive Guide (Tom White)",
+    "gold_pages": [104],
+    "required_terms": ["minelli", "nosql distilled", "tom white"]
+  },
+  {
+    "id": "E10",
+    "category": "easy",
+    "question": "What is the NPTEL course ID and host institute for the alternative SWAYAM/NPTEL course listed under AU202 Environmental Science?",
+    "gold_answer": "NPTEL ID 127105018, IIT KGP (Prof. Brajesh Kumar Dubey)",
+    "gold_pages": [91],
+    "required_terms": ["127105018", "iit kgp"]
+  },
+  {
+    "id": "H01",
+    "category": "hard",
+    "question": "List the credit breakup across all 8 course categories that sum to 163 total credits.",
+    "gold_answer": "HS: 15, BS: 23, ES: 22, PC: 54, PE: 18, OE: 15, EEC: 16, Audit: 0 (Total: 163)",
+    "gold_pages": [15],
+    "required_terms": ["15", "23", "22", "54", "18", "16", "163"]
+  },
+  {
+    "id": "H02",
+    "category": "hard",
+    "question": "Explain the three-digit course level coding scheme: what do odd/even suffixes and the hundreds digit signify?",
+    "gold_answer": "Odd numbers are for odd-semester courses and even numbers for even-semester courses; the hundreds-place digit signifies the year (101/102 first year, 201/202 second year, 301/302 third year).",
+    "gold_pages": [16],
+    "required_terms": ["odd", "even", "year", "101"]
+  },
+  {
+    "id": "H03",
+    "category": "hard",
+    "question": "How are Lecture (L), Tutorial (T), and Practical (P) hours per week converted into credits?",
+    "gold_answer": "1 Hr Lecture = 1 Credit, 1 Hr Tutorial = 1 Credit, 1 Hr Practical = 0.5 Credit (2 Hours Practical = 1 Credit).",
+    "gold_pages": [15],
+    "required_terms": ["0.5", "1 credit", "2 hours"]
+  },
+  {
+    "id": "H04",
+    "category": "hard",
+    "question": "List all five Employment Enhancement Courses [EEC] with their course codes, semesters, and credits.",
+    "gold_answer": "EEC202 Independent Project (Sem III, 1.5), EEC301 Summer Internship-I (Sem V, 1.5), EEC401 Project-I (Sem VII, 3), EEC403 Summer Internship-II (Sem VII, 3), EEC402 Project-II (Sem VIII, 7); Total 16 credits.",
+    "gold_pages": [19],
+    "required_terms": ["eec202", "eec301", "eec401", "eec403", "eec402", "16"]
+  },
+  {
+    "id": "H05",
+    "category": "hard",
+    "question": "How do internal assessment and end-semester exam weightages differ between Theory courses and Practical courses?",
+    "gold_answer": "Theory is 40% internal and 60% end-semester; Practical is 60% internal and 40% end-semester.",
+    "gold_pages": [21],
+    "required_terms": ["40%", "60%", "theory", "practical"]
+  },
+  {
+    "id": "H06",
+    "category": "hard",
+    "question": "List the Semester IV courses, their course codes, and the Semester IV credit total shown in the table.",
+    "gold_answer": "AU202 (0), PC202 (3), PC204 (4), PC206 (4), PC208 (3), PC210 (3), HS202 (2), EEC202 (1.5); table shows TOTAL 20.5 (+1.5 EEC202).",
+    "gold_pages": [26],
+    "required_terms": ["pc202", "pc204", "pc206", "pc208", "pc210", "hs202", "20.5"]
+  },
+  {
+    "id": "H07",
+    "category": "hard",
+    "question": "In Semester VII, what specific subject groups must Professional Elective III and Professional Elective IV include at least one course from?",
+    "gold_answer": "PE-III: Computer Vision and Image Processing / NLP / Speech Processing; PE-IV: GA / HMM / ANN / SVM.",
+    "gold_pages": [27],
+    "required_terms": ["computer vision", "nlp", "speech", "hmm", "svm"]
+  },
+  {
+    "id": "H08",
+    "category": "hard",
+    "question": "Which IoT communication protocols and hardware platforms are explicitly mentioned in PC303 (Introduction to IoT and Embedded Computing)?",
+    "gold_answer": "Protocols: MQTT, CoAP, 6LoPAN/6LoWPAN, HTTP, AMQP; Hardware: Raspberry Pi and Arduino.",
+    "gold_pages": [104, 105],
+    "required_terms": ["mqtt", "coap", "raspberry pi", "arduino"]
+  },
+  {
+    "id": "H09",
+    "category": "hard",
+    "question": "Name at least eight of the eleven suggested Professional Electives listed in Appendix I.",
+    "gold_answer": "Image Processing and Computer Vision, NLP, Speech Processing, AI in Healthcare, Information Retrieval, Mining of Massive Datasets, Mathematics for ML, Web Technologies for Advanced Data Visualization, Toolkits for ML, Advanced ML, Neural Networks Architectures for Data Analysis.",
+    "gold_pages": [127],
+    "required_terms": ["computer vision", "natural language processing", "speech processing", "healthcare", "information retrieval", "mining"]
+  },
+  {
+    "id": "H10",
+    "category": "hard",
+    "question": "Which three textbooks are listed for the Natural Language Processing elective in Appendix I?",
+    "gold_answer": "Dan Jurafsky & James H. Martin (Speech and Language Processing), Jacob Eisenstein (Natural Language Processing), Delip Rao & Brian McMahan (Natural Language Processing with PyTorch).",
+    "gold_pages": [131],
+    "required_terms": ["jurafsky", "eisenstein", "delip rao"]
+  },
+  {
+    "id": "U01",
+    "category": "unanswerable",
+    "question": "What was the average placement package (CTC) for B.Tech AI and Data Science graduates at VIT Vellore in 2025?",
+    "gold_answer": "Not found in the provided document.",
+    "gold_pages": [],
+    "required_terms": []
+  },
+  {
+    "id": "U02",
+    "category": "unanswerable",
+    "question": "What annual hostel and mess fee is prescribed by AICTE for B.Tech AI & DS students?",
+    "gold_answer": "Not found in the provided document.",
+    "gold_pages": [],
+    "required_terms": []
+  },
+  {
+    "id": "U03",
+    "category": "unanswerable",
+    "question": "Does this AICTE curriculum require universities to adopt PlantoOS or CodingPro virtual labs?",
+    "gold_answer": "Not found in the provided document.",
+    "gold_pages": [],
+    "required_terms": []
+  },
+  {
+    "id": "U04",
+    "category": "unanswerable",
+    "question": "What is the API pricing per million tokens for GPT-4o or Claude 3.5 Sonnet mentioned in Appendix II?",
+    "gold_answer": "Not found in the provided document.",
+    "gold_pages": [],
+    "required_terms": []
+  },
+  {
+    "id": "U05",
+    "category": "unanswerable",
+    "question": "How many marks are deducted per day for late submission of Semester III assignments under AICTE rules?",
+    "gold_answer": "Not found in the provided document.",
+    "gold_pages": [],
+    "required_terms": []
+  }
+]
